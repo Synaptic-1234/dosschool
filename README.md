@@ -20,3 +20,5 @@ Go to 3a if you see one folder or the file svrproc42 else go to 3b
 6. go to your browser and go to localhost:TheNumberYouSavedEarlier if its showing a white screen repeat step 5 until it throws an error. (You may have to open a ton of these depending on how powerful your hardware is)
 
 7. Enjoy.
+
+###### the exe is compiled with pyinstaller
